@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://premmallik.in/sitemap.xml
